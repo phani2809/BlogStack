@@ -1,0 +1,73 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap");
+
+:root {
+  --bg: #f4f6fb;
+  --surface: #ffffff;
+  --text: #1f2937;
+  --muted: #607085;
+  --primary: #0d6efd;
+  --primary-strong: #0847c8;
+  --border: #e2e8f0;
+  --shadow-soft: 0 10px 25px rgba(14, 23, 38, 0.06);
+  --gradient-main: linear-gradient(135deg, #e5f0ff 0%, #f8faff 45%, #e9f7ff 100%);
+}
+
+[data-theme="dark"] {
+  --bg: #121922;
+  --surface: #1c2735;
+  --text: #ecf1f8;
+  --muted: #a4b1c4;
+  --primary: #6cb6ff;
+  --primary-strong: #8ec6ff;
+  --border: #2c3b4f;
+  --shadow-soft: 0 10px 30px rgba(1, 6, 12, 0.45);
+  --gradient-main: linear-gradient(135deg, #112136 0%, #162b41 50%, #17304b 100%);
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.brand-mark,
+.brand-wordmark {
+  font-family: "Poppins", sans-serif;
+  color: var(--text);
+}
+
+a {
+  color: inherit;
+}
+
+.form-control,
+.form-select,
+.btn,
+.card {
+  border-radius: 0.9rem;
+}
+
+.form-control,
+.form-select {
+  border-color: var(--border);
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.16);
+}

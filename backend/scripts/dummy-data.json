@@ -1,0 +1,42 @@
+{
+  "users": [
+    {
+      "name": "Admin User",
+      "email": "admin@blogstack.dev",
+      "password": "admin123",
+      "role": "Admin"
+    },
+    {
+      "name": "Ava Writer",
+      "email": "author@blogstack.dev",
+      "password": "author123",
+      "role": "Author"
+    },
+    {
+      "name": "Rian Reader",
+      "email": "reader@blogstack.dev",
+      "password": "reader123",
+      "role": "Reader"
+    }
+  ],
+  "posts": [
+    {
+      "title": "Building Better Habits as a Developer",
+      "status": "published",
+      "category": "Productivity",
+      "tags": ["habits", "developer", "career"]
+    },
+    {
+      "title": "React Performance Tips for Students",
+      "status": "published",
+      "category": "Frontend",
+      "tags": ["react", "performance", "javascript"]
+    },
+    {
+      "title": "Draft: Notes on API Security",
+      "status": "draft",
+      "category": "Backend",
+      "tags": ["security", "api", "node"]
+    }
+  ]
+}
